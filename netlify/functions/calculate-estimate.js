@@ -2,7 +2,7 @@
 // Secure backend calculator logic for ID Work Studio
 // Public site sends form selections here. This file is not exposed to visitors.
 
-exports.handler = async (event) => {
+export const handler = async (event) => {
   try {
     const incoming = JSON.parse(event.body || '{}');
 
